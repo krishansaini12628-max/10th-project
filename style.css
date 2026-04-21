@@ -1,0 +1,55 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+header{
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+div{
+    height: 450px;
+    text-align: center;
+    background-image: url("http://www.selectcarhire.co.za/images/cars2.png");
+    background-size: cover;
+    background-color: rgb(31, 99, 39);
+    margin-bottom: 20px;
+}
+div h3,p,button{
+    padding: 10px;
+    color: white;   
+}
+.b1{
+    background-color: red;
+}
+.b2{
+    background-color: black;
+}
+cart{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+section img{
+    width: 250px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 2px;
+    object-fit: cover;
+}
+section{
+       display: inline-block;
+}
+
+.s1{
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    box-shadow: 0 8px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+section h2,h4{
+    padding: 10px;
+}
